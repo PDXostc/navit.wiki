@@ -24,9 +24,9 @@ $ means normal user on target (app)
 
 3.) When run correctly you should see something like: 
 
-gpsd:ERROR: NTPD shmget(1314148402, 80, 666) fail: Permission denied
+`gpsd:ERROR: NTPD shmget(1314148402, 80, 666) fail: Permission denied
 gpsd:ERROR: NTPD shmget(1314148403, 80, 666) fail: Permission denied
 gpsd:ERROR: shmget(1196446532, 31532, 0666) failed: Permission denied
 gpsd:ERROR: shared-segment creation failed,
-gpsfake: log cycle of portland.nme begins.
+gpsfake: log cycle of portland.nme begins.`
 
