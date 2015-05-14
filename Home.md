@@ -2,9 +2,8 @@ Welcome to the navit wiki!
 
 Running gpsfake on target
 
-$ means normal user on target (app)
-
-\# means root on target (root)
+    $ means normal user on target (app)
+    \# means root on target (root)
 
 1.) Login as a root (ssh root@TIZEN_IP)
 
