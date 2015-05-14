@@ -25,3 +25,12 @@ Running gpsfake on target
     gpsd:ERROR: shared-segment creation failed,
     gpsfake: log cycle of portland.nme begins.
 
+When not run correctly you'll see: 
+
+    Processing portland.nme
+    gpsd:ERROR: can't bind to IPv4 port 2947, Address already in use
+    gpsd:ERROR: maybe gpsd is already running!
+    gpsd:ERROR: can't bind to IPv6 port 2947, Address already in use
+    gpsd:ERROR: maybe gpsd is already running!
+    gpsfake: log cycle of portland.nme begins.
+
