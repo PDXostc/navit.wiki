@@ -11,4 +11,5 @@ Download all rpms from target release (https://github.com/PDXostc/navit/releases
 #Prepare the target
 
 Make sure that you can ssh into app and root user accounts. App account is a bit tricky since you need to set up password first. In order to do that login as root and then
+
     # passwd app
