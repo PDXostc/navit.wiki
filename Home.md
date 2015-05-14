@@ -12,13 +12,10 @@ Running gpsfake on target
 
 2.) Login as user 
 
-`$ wget https://raw.githubusercontent.com/ukyg9e5r6k7gubiekd6/gpsd/master/gpsfake`
-
-`$ chmod +x gpsfake`
-
-`$ wget https://raw.githubusercontent.com/PDXostc/navit/develop/portland.nme`
-
-`$ gpsfake -c 0.1 portland.nme`
+    $ wget https://raw.githubusercontent.com/ukyg9e5r6k7gubiekd6/gpsd/master/gpsfake`
+    $ chmod +x gpsfake`
+    $ wget https://raw.githubusercontent.com/PDXostc/navit/develop/portland.nme`
+    $ gpsfake -c 0.1 portland.nme`
 
 3.) When run correctly you should see something like: 
 
