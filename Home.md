@@ -10,7 +10,7 @@ $ means normal user on target (app)
 
 \# systemctl stop gpsd
 
-\# systemctl stop gpsd.socket
+\# `systemctl stop gpsd.socket`
 
 2.) Login as user 
 
