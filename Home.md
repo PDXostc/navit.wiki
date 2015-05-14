@@ -15,6 +15,9 @@ $ means normal user on target (app)
 2.) Login as user 
 
 `$ wget https://raw.githubusercontent.com/ukyg9e5r6k7gubiekd6/gpsd/master/gpsfake`
+
 `$ chmod +x gpsfake`
+
 `$ wget https://raw.githubusercontent.com/PDXostc/navit/develop/portland.nme`
+
 `$ gpsfake -c 0.1 portland.nme`
