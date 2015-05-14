@@ -8,7 +8,7 @@ $ means normal user on target (app)
 
 1.) Login as a root (ssh root@TIZEN_IP)
 
-`# systemctl stop gpsd
+` # systemctl stop gpsd
 
 #systemctl stop gpsd.socket`
 
